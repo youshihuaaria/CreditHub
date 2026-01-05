@@ -5,7 +5,6 @@ import me.aria.credit.user_service.dto.request.UserRequest;
 import me.aria.credit.user_service.dto.request.UserRequestGoogle;
 import me.aria.credit.user_service.dto.response.UserEnabledResponse;
 import me.aria.credit.user_service.dto.response.UserResponse;
-import me.aria.credit.user_service.entity.Role;
 import me.aria.credit.user_service.entity.User;
 import org.mapstruct.Mapper;
 import org.mapstruct.Mapping;
